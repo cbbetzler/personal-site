@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Bugs",
-    "show": "Jesse Welles",
-    "url": "https://open.spotify.com/track/2Fs3BXtegC7uLQy7ElpETE",
-    "image": "https://i.scdn.co/image/ab67616d0000b273fa8b483f9a0d478c64f9bc67",
-    "playedAt": "2026-11-29T06:12:59.328Z"
+    "title": "Shadow Of A Man",
+    "show": "Neulore",
+    "url": "https://open.spotify.com/track/7xskGOQQB3QlmBGlX6aNRX",
+    "image": "https://i.scdn.co/image/ab67616d0000b27330402b7d89ea709725ac30a7",
+    "playedAt": "2026-11-30T01:15:33.188Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8aec6420b46053b5d1786dbe05",
     "playedAt": "2026-11-27T19:59:09.635Z"
   },
-  "fetchedAt": "2026-11-29T10:28:24.661Z"
+  "fetchedAt": "2026-11-30T01:28:23.806Z"
 }
