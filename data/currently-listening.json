@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "Shadow Of A Man",
-    "show": "Neulore",
-    "url": "https://open.spotify.com/track/7xskGOQQB3QlmBGlX6aNRX",
-    "image": "https://i.scdn.co/image/ab67616d0000b27330402b7d89ea709725ac30a7",
-    "playedAt": "2026-11-30T01:15:33.188Z"
+    "title": "Dead Letter & The Infinite Yes",
+    "show": "Wintersleep",
+    "url": "https://open.spotify.com/track/7uwHLRvXuqCZOYXZYiQFF2",
+    "image": "https://i.scdn.co/image/ab67616d0000b273b4c03320bcd040ba872767c7",
+    "playedAt": "2026-12-01T01:47:41.139Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "The avalanche that hit math is coming for AI development",
-    "show": "Dwarkesh Podcast",
-    "url": "https://open.spotify.com/episode/5udNjeb56YlfvXjDGnopcz",
-    "image": "https://i.scdn.co/image/ab6765630000ba8aec6420b46053b5d1786dbe05",
-    "playedAt": "2026-11-27T19:59:09.635Z"
+    "title": "Mercor Raises $750M at $20B Valuation | CEO Brendan Foody",
+    "show": "Sourcery",
+    "url": "https://open.spotify.com/episode/1eLgzpoXfXGNIqIhXaEPjQ",
+    "image": "https://i.scdn.co/image/ab6765630000ba8a4dd639065e656d4444154a9d",
+    "playedAt": "2026-12-01T02:13:46.970Z"
   },
-  "fetchedAt": "2026-11-30T01:28:23.806Z"
+  "fetchedAt": "2026-12-01T02:13:46.970Z"
 }
