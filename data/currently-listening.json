@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "Make You Better",
-    "show": "The Decemberists",
-    "url": "https://open.spotify.com/track/5YF9LcLUnzyiiPul1DyZwa",
-    "image": "https://i.scdn.co/image/ab67616d0000b273e06974454d6bbc39962808d7",
-    "playedAt": "2026-12-01T08:05:44.009Z"
+    "title": "Monster Ballads",
+    "show": "Josh Ritter",
+    "url": "https://open.spotify.com/track/6vChrhAbs905rfNb8B7aXR",
+    "image": "https://i.scdn.co/image/ab67616d0000b273882c57215c1f899c9bbd2898",
+    "playedAt": "2026-12-02T04:05:37.416Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "Abdul El-Sayed on Shaking Up Washington, and His Own Party",
-    "show": "The Daily",
-    "url": "https://open.spotify.com/episode/7ctW30Ak89uwnnDE2xsZKB",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a97dc3505ff652cd19c34a837",
-    "playedAt": "2026-12-01T19:28:23.520Z"
+    "title": "The Supreme Court Battle Over ‘America’s Rifle,’ and Lawmakers Slam Jensen Huang as ‘Naïve’",
+    "show": "The Headlines",
+    "url": "https://open.spotify.com/episode/4mtJ0EeMVBWivtfzaNbewX",
+    "image": "https://i.scdn.co/image/ab6765630000ba8a244cd635fdd1a78789e438ed",
+    "playedAt": "2026-12-02T16:11:36.247Z"
   },
-  "fetchedAt": "2026-12-01T19:28:23.520Z"
+  "fetchedAt": "2026-12-02T16:11:36.247Z"
 }
