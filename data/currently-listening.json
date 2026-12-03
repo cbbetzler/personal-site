@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "Monster Ballads",
-    "show": "Josh Ritter",
-    "url": "https://open.spotify.com/track/6vChrhAbs905rfNb8B7aXR",
-    "image": "https://i.scdn.co/image/ab67616d0000b273882c57215c1f899c9bbd2898",
-    "playedAt": "2026-12-02T04:05:37.416Z"
+    "title": "The Sky Is A Neighborhood",
+    "show": "Foo Fighters",
+    "url": "https://open.spotify.com/track/3kdMzXOcrDIdSWLdONHNK5",
+    "image": "https://i.scdn.co/image/ab67616d0000b273c0fc3e2ea7df505a73658846",
+    "playedAt": "2026-12-03T05:01:45.554Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "The Supreme Court Battle Over ‘America’s Rifle,’ and Lawmakers Slam Jensen Huang as ‘Naïve’",
-    "show": "The Headlines",
-    "url": "https://open.spotify.com/episode/4mtJ0EeMVBWivtfzaNbewX",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a244cd635fdd1a78789e438ed",
-    "playedAt": "2026-12-02T16:11:36.247Z"
+    "title": "The Woman at the Center of the Nvidia Spy Saga",
+    "show": "The Daily",
+    "url": "https://open.spotify.com/episode/7zvHaF3hfBOsqDWbrH6mGG",
+    "image": "https://i.scdn.co/image/ab6765630000ba8ab87bbd9d6bf9c079b70c3fbc",
+    "playedAt": "2026-12-03T18:14:23.737Z"
   },
-  "fetchedAt": "2026-12-02T16:11:36.247Z"
+  "fetchedAt": "2026-12-03T18:14:23.737Z"
 }
