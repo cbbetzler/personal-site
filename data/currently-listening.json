@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "The Sky Is A Neighborhood",
-    "show": "Foo Fighters",
-    "url": "https://open.spotify.com/track/3kdMzXOcrDIdSWLdONHNK5",
-    "image": "https://i.scdn.co/image/ab67616d0000b273c0fc3e2ea7df505a73658846",
-    "playedAt": "2026-12-03T05:01:45.554Z"
+    "title": "The Rock Show",
+    "show": "blink-182",
+    "url": "https://open.spotify.com/track/2ydUT1pFhuLDnouelIv4WH",
+    "image": "https://i.scdn.co/image/ab67616d0000b273d9d27e5b56e2b983e54dba64",
+    "playedAt": "2026-12-04T02:58:33.842Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8ab87bbd9d6bf9c079b70c3fbc",
     "playedAt": "2026-12-03T18:14:23.737Z"
   },
-  "fetchedAt": "2026-12-03T18:14:23.737Z"
+  "fetchedAt": "2026-12-04T09:43:55.008Z"
 }
