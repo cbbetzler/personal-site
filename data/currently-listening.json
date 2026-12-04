@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "The Rock Show",
-    "show": "blink-182",
-    "url": "https://open.spotify.com/track/2ydUT1pFhuLDnouelIv4WH",
-    "image": "https://i.scdn.co/image/ab67616d0000b273d9d27e5b56e2b983e54dba64",
-    "playedAt": "2026-12-04T02:58:33.842Z"
+    "title": "Old Pine - EP Version",
+    "show": "Ben Howard",
+    "url": "https://open.spotify.com/track/3KdYkzww6dbqQ37bNQSODD",
+    "image": "https://i.scdn.co/image/ab67616d0000b273b6764c82c6b021ac7e13f70b",
+    "playedAt": "2026-12-04T16:58:20.284Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "The Woman at the Center of the Nvidia Spy Saga",
+    "title": "The Public Interrogation of Jensen Huang",
     "show": "The Daily",
-    "url": "https://open.spotify.com/episode/7zvHaF3hfBOsqDWbrH6mGG",
-    "image": "https://i.scdn.co/image/ab6765630000ba8ab87bbd9d6bf9c079b70c3fbc",
-    "playedAt": "2026-12-03T18:14:23.737Z"
+    "url": "https://open.spotify.com/episode/1aqhW09Tk1AQmtQWIX9Ccn",
+    "image": "https://i.scdn.co/image/ab6765630000ba8a15a9ff7f3b9b554fbdd5d257",
+    "playedAt": "2026-12-04T19:08:01.915Z"
   },
-  "fetchedAt": "2026-12-04T09:43:55.008Z"
+  "fetchedAt": "2026-12-04T19:08:01.915Z"
 }
