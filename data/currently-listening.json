@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Old Pine - EP Version",
-    "show": "Ben Howard",
-    "url": "https://open.spotify.com/track/3KdYkzww6dbqQ37bNQSODD",
-    "image": "https://i.scdn.co/image/ab67616d0000b273b6764c82c6b021ac7e13f70b",
-    "playedAt": "2026-12-04T16:58:20.284Z"
+    "title": "Money Trees",
+    "show": "Kendrick Lamar, Jay Rock",
+    "url": "https://open.spotify.com/track/2HbKqm4o0w5wEeEFXm2sD4",
+    "image": "https://i.scdn.co/image/ab67616d0000b273d28d2ebdedb220e479743797",
+    "playedAt": "2026-12-05T19:17:12.501Z"
   },
   "podcast": {
     "type": "episode",
@@ -13,7 +13,7 @@
     "show": "The Daily",
     "url": "https://open.spotify.com/episode/1aqhW09Tk1AQmtQWIX9Ccn",
     "image": "https://i.scdn.co/image/ab6765630000ba8a15a9ff7f3b9b554fbdd5d257",
-    "playedAt": "2026-12-04T19:08:01.915Z"
+    "playedAt": "2026-12-05T19:17:12.501Z"
   },
-  "fetchedAt": "2026-12-04T19:08:01.915Z"
+  "fetchedAt": "2026-12-05T19:17:12.501Z"
 }
