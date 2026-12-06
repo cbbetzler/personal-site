@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Money Trees",
-    "show": "Kendrick Lamar, Jay Rock",
-    "url": "https://open.spotify.com/track/2HbKqm4o0w5wEeEFXm2sD4",
+    "title": "m.A.A.d city",
+    "show": "Kendrick Lamar, MC Eiht",
+    "url": "https://open.spotify.com/track/439TlnnznSiBbQbgXiBqAd",
     "image": "https://i.scdn.co/image/ab67616d0000b273d28d2ebdedb220e479743797",
-    "playedAt": "2026-12-05T19:17:12.501Z"
+    "playedAt": "2026-12-05T23:17:25.060Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8a15a9ff7f3b9b554fbdd5d257",
     "playedAt": "2026-12-05T19:17:12.501Z"
   },
-  "fetchedAt": "2026-12-05T19:17:12.501Z"
+  "fetchedAt": "2026-12-06T01:43:09.030Z"
 }
