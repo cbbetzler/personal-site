@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "m.A.A.d city",
-    "show": "Kendrick Lamar, MC Eiht",
-    "url": "https://open.spotify.com/track/439TlnnznSiBbQbgXiBqAd",
-    "image": "https://i.scdn.co/image/ab67616d0000b273d28d2ebdedb220e479743797",
-    "playedAt": "2026-12-05T23:17:25.060Z"
+    "title": "Love Like This",
+    "show": "Kodaline",
+    "url": "https://open.spotify.com/track/58HH7mUdFhh2uHciYZ33n1",
+    "image": "https://i.scdn.co/image/ab67616d0000b2733e42854096da9a3b1ca901c9",
+    "playedAt": "2026-12-08T00:45:36.543Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "The Public Interrogation of Jensen Huang",
+    "title": "El Niño Is Here, and It’s Brutal",
     "show": "The Daily",
-    "url": "https://open.spotify.com/episode/1aqhW09Tk1AQmtQWIX9Ccn",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a15a9ff7f3b9b554fbdd5d257",
-    "playedAt": "2026-12-05T19:17:12.501Z"
+    "url": "https://open.spotify.com/episode/7tYL58z7YMbFVoHZieq4X6",
+    "image": "https://i.scdn.co/image/ab6765630000ba8a32fb00ffbb4e428e78ff06ea",
+    "playedAt": "2026-12-08T02:05:18.979Z"
   },
-  "fetchedAt": "2026-12-06T01:43:09.030Z"
+  "fetchedAt": "2026-12-08T02:05:18.979Z"
 }
