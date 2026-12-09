@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "I Can Lift a Car",
-    "show": "WALK THE MOON",
-    "url": "https://open.spotify.com/track/6v6S5TvOsrPofUWst04BLF",
-    "image": "https://i.scdn.co/image/ab67616d0000b2737f768e99c363b6ee0995556e",
-    "playedAt": "2026-12-08T03:00:32.273Z"
+    "title": "New Perspective",
+    "show": "Noah Kahan",
+    "url": "https://open.spotify.com/track/1M39ETXmej4g9EMSeXPUgj",
+    "image": "https://i.scdn.co/image/ab67616d0000b2736ee35072df1af802cca09918",
+    "playedAt": "2026-12-09T08:34:42.195Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "El Niño Is Here, and It’s Brutal",
+    "title": "The Secret Money Behind Trump’s D.C. Makeover",
     "show": "The Daily",
-    "url": "https://open.spotify.com/episode/7tYL58z7YMbFVoHZieq4X6",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a32fb00ffbb4e428e78ff06ea",
-    "playedAt": "2026-12-08T02:05:18.979Z"
+    "url": "https://open.spotify.com/episode/4IZlJ1aW6LTwamizxB7OM8",
+    "image": "https://i.scdn.co/image/ab6765630000ba8a57f82c1a12910a1d0b13618f",
+    "playedAt": "2026-12-09T12:49:46.297Z"
   },
-  "fetchedAt": "2026-12-08T13:17:27.761Z"
+  "fetchedAt": "2026-12-09T12:49:46.297Z"
 }
