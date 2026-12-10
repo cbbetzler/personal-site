@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "The Deepest Sighs, the Frankest Shadows",
-    "show": "Gang of Youths",
-    "url": "https://open.spotify.com/track/5Q5o0jX8RwrHRdLYQkg6BA",
-    "image": "https://i.scdn.co/image/ab67616d0000b273a2329c84c1421041f06a7ad5",
-    "playedAt": "2026-12-10T01:54:40.361Z"
+    "title": "Downfall",
+    "show": "Noah Kahan",
+    "url": "https://open.spotify.com/track/0cvrMGzr2LhZAG5SP8KDUB",
+    "image": "https://i.scdn.co/image/ab67616d0000b273c39789e2dbdad5af5736e07a",
+    "playedAt": "2026-12-10T08:06:58.392Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8a99bb7e2a815074d73752e749",
     "playedAt": "2026-12-10T04:12:02.934Z"
   },
-  "fetchedAt": "2026-12-10T04:12:02.934Z"
+  "fetchedAt": "2026-12-10T19:44:44.561Z"
 }
