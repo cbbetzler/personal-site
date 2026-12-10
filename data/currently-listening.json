@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "New Perspective",
-    "show": "Noah Kahan",
-    "url": "https://open.spotify.com/track/1M39ETXmej4g9EMSeXPUgj",
-    "image": "https://i.scdn.co/image/ab67616d0000b2736ee35072df1af802cca09918",
-    "playedAt": "2026-12-09T08:34:42.195Z"
+    "title": "The Deepest Sighs, the Frankest Shadows",
+    "show": "Gang of Youths",
+    "url": "https://open.spotify.com/track/5Q5o0jX8RwrHRdLYQkg6BA",
+    "image": "https://i.scdn.co/image/ab67616d0000b273a2329c84c1421041f06a7ad5",
+    "playedAt": "2026-12-10T01:54:40.361Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "The Secret Money Behind Trump’s D.C. Makeover",
+    "title": "Inside the Freakout Over Encryption",
     "show": "The Daily",
-    "url": "https://open.spotify.com/episode/4IZlJ1aW6LTwamizxB7OM8",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a57f82c1a12910a1d0b13618f",
-    "playedAt": "2026-12-09T12:49:46.297Z"
+    "url": "https://open.spotify.com/episode/0OTHghx2bqvizHNLsblx1B",
+    "image": "https://i.scdn.co/image/ab6765630000ba8a99bb7e2a815074d73752e749",
+    "playedAt": "2026-12-10T04:12:02.934Z"
   },
-  "fetchedAt": "2026-12-09T12:49:46.297Z"
+  "fetchedAt": "2026-12-10T04:12:02.934Z"
 }
