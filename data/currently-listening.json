@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Downfall",
-    "show": "Noah Kahan",
-    "url": "https://open.spotify.com/track/0cvrMGzr2LhZAG5SP8KDUB",
-    "image": "https://i.scdn.co/image/ab67616d0000b273c39789e2dbdad5af5736e07a",
-    "playedAt": "2026-12-10T08:06:58.392Z"
+    "title": "the van",
+    "show": "Bleachers",
+    "url": "https://open.spotify.com/track/2VdzNDpYVvBvteqFeInmH4",
+    "image": "https://i.scdn.co/image/ab67616d0000b27318cdf1e2b9a0ab04b987699b",
+    "playedAt": "2026-12-11T06:57:06.042Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8a99bb7e2a815074d73752e749",
     "playedAt": "2026-12-10T04:12:02.934Z"
   },
-  "fetchedAt": "2026-12-10T19:44:44.561Z"
+  "fetchedAt": "2026-12-11T10:17:47.961Z"
 }
