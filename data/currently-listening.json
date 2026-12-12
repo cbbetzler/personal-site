@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Unless It's Kicks",
-    "show": "Okkervil River",
-    "url": "https://open.spotify.com/track/1RFpfQeGGb8ORcm1qk1eGe",
-    "image": "https://i.scdn.co/image/ab67616d0000b273ccd9ff21cb46adf809433eca",
-    "playedAt": "2026-12-12T03:24:08.914Z"
+    "title": "Illinois Sky",
+    "show": "Michigan Rattlers",
+    "url": "https://open.spotify.com/track/01CHFOuLkFP89HWW9JfuzN",
+    "image": "https://i.scdn.co/image/ab67616d0000b273c4471702f1fe6cfa9c5022b3",
+    "playedAt": "2026-12-12T04:25:21.302Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8aeccac055499f67ace195c3c6",
     "playedAt": "2026-12-12T04:14:29.781Z"
   },
-  "fetchedAt": "2026-12-12T04:14:29.781Z"
+  "fetchedAt": "2026-12-12T19:47:14.610Z"
 }
