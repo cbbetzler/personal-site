@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "the van",
-    "show": "Bleachers",
-    "url": "https://open.spotify.com/track/2VdzNDpYVvBvteqFeInmH4",
-    "image": "https://i.scdn.co/image/ab67616d0000b27318cdf1e2b9a0ab04b987699b",
-    "playedAt": "2026-12-11T06:57:06.042Z"
+    "title": "Unless It's Kicks",
+    "show": "Okkervil River",
+    "url": "https://open.spotify.com/track/1RFpfQeGGb8ORcm1qk1eGe",
+    "image": "https://i.scdn.co/image/ab67616d0000b273ccd9ff21cb46adf809433eca",
+    "playedAt": "2026-12-12T03:24:08.914Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "Inside the Freakout Over Encryption",
+    "title": "A Supreme Court Showdown on Deportations",
     "show": "The Daily",
-    "url": "https://open.spotify.com/episode/0OTHghx2bqvizHNLsblx1B",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a99bb7e2a815074d73752e749",
-    "playedAt": "2026-12-10T04:12:02.934Z"
+    "url": "https://open.spotify.com/episode/1vGGUNdWscFd2RZSdje1Ih",
+    "image": "https://i.scdn.co/image/ab6765630000ba8aeccac055499f67ace195c3c6",
+    "playedAt": "2026-12-12T04:14:29.781Z"
   },
-  "fetchedAt": "2026-12-11T10:17:47.961Z"
+  "fetchedAt": "2026-12-12T04:14:29.781Z"
 }
