@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Illinois Sky",
-    "show": "Michigan Rattlers",
-    "url": "https://open.spotify.com/track/01CHFOuLkFP89HWW9JfuzN",
-    "image": "https://i.scdn.co/image/ab67616d0000b273c4471702f1fe6cfa9c5022b3",
-    "playedAt": "2026-12-12T04:25:21.302Z"
+    "title": "Got You",
+    "show": "Noah Reid",
+    "url": "https://open.spotify.com/track/4kBnrIQPDzObQAOa2MKZjZ",
+    "image": "https://i.scdn.co/image/ab67616d0000b273370a5b4d037025bc764c0926",
+    "playedAt": "2026-12-12T23:24:49.052Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8aeccac055499f67ace195c3c6",
     "playedAt": "2026-12-12T04:14:29.781Z"
   },
-  "fetchedAt": "2026-12-12T19:47:14.610Z"
+  "fetchedAt": "2026-12-13T08:37:20.572Z"
 }
