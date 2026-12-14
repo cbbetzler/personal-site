@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Got You",
-    "show": "Noah Reid",
-    "url": "https://open.spotify.com/track/4kBnrIQPDzObQAOa2MKZjZ",
-    "image": "https://i.scdn.co/image/ab67616d0000b273370a5b4d037025bc764c0926",
-    "playedAt": "2026-12-12T23:24:49.052Z"
+    "title": "11:11",
+    "show": "Arkells",
+    "url": "https://open.spotify.com/track/52C4UZy0tWQaj7aupTnJx5",
+    "image": "https://i.scdn.co/image/ab67616d0000b273565302c5db3c45b389d1cd56",
+    "playedAt": "2026-12-13T22:52:54.348Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8aeccac055499f67ace195c3c6",
     "playedAt": "2026-12-12T04:14:29.781Z"
   },
-  "fetchedAt": "2026-12-13T08:37:20.572Z"
+  "fetchedAt": "2026-12-14T00:58:24.615Z"
 }
