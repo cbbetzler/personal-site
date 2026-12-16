@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "J.A.R. (Jason Andrew Relva)",
-    "show": "Green Day",
-    "url": "https://open.spotify.com/track/6CRMLUOC30ZYTJEUJrPxaE",
-    "image": "https://i.scdn.co/image/ab67616d0000b273f7bcced5cc8ee6e45f8f3330",
-    "playedAt": "2026-12-16T06:16:12.555Z"
+    "title": "Blood - triple j Like A Version",
+    "show": "Gang of Youths, triple j",
+    "url": "https://open.spotify.com/track/18BUr1iOVEjU6BCo3jxldj",
+    "image": "https://i.scdn.co/image/ab67616d0000b2737b108ff903024b8a19a954bd",
+    "playedAt": "2026-12-16T17:15:54.506Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
+    "title": "A New, Fragile Coalition Takes Power in Israel",
     "show": "The Daily",
-    "url": "https://open.spotify.com/episode/760lTpAnLTLDi57jntpyV2",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a03c356ecc822da7e6d52b4eb",
-    "playedAt": "2026-12-16T06:35:22.716Z"
+    "url": "https://open.spotify.com/episode/76znOJr6u4B05it7NiZXxd",
+    "image": "https://i.scdn.co/image/ab6765630000ba8ab39175dd0f1432e64027e114",
+    "playedAt": "2026-12-16T17:59:00.884Z"
   },
-  "fetchedAt": "2026-12-16T06:35:22.716Z"
+  "fetchedAt": "2026-12-16T17:59:00.884Z"
 }
