@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Blood - triple j Like A Version",
-    "show": "Gang of Youths, triple j",
-    "url": "https://open.spotify.com/track/18BUr1iOVEjU6BCo3jxldj",
-    "image": "https://i.scdn.co/image/ab67616d0000b2737b108ff903024b8a19a954bd",
-    "playedAt": "2026-12-16T17:15:54.506Z"
+    "title": "Let Me Down Easy",
+    "show": "Gang of Youths",
+    "url": "https://open.spotify.com/track/7DPQwyMQADl9Y8oSvSVpfg",
+    "image": "https://i.scdn.co/image/ab67616d0000b273a2329c84c1421041f06a7ad5",
+    "playedAt": "2026-12-16T17:19:03.948Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8ab39175dd0f1432e64027e114",
     "playedAt": "2026-12-16T17:59:00.884Z"
   },
-  "fetchedAt": "2026-12-16T17:59:00.884Z"
+  "fetchedAt": "2026-12-17T05:56:27.148Z"
 }
