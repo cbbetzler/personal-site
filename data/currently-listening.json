@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Let Me Down Easy",
-    "show": "Gang of Youths",
-    "url": "https://open.spotify.com/track/7DPQwyMQADl9Y8oSvSVpfg",
-    "image": "https://i.scdn.co/image/ab67616d0000b273a2329c84c1421041f06a7ad5",
-    "playedAt": "2026-12-16T17:19:03.948Z"
+    "title": "Geek Stink Breath",
+    "show": "Green Day",
+    "url": "https://open.spotify.com/track/1Dwxsxt3kpT3dZuzNrbLjS",
+    "image": "https://i.scdn.co/image/ab67616d0000b273f7bcced5cc8ee6e45f8f3330",
+    "playedAt": "2026-12-17T06:25:05.416Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8ab39175dd0f1432e64027e114",
     "playedAt": "2026-12-16T17:59:00.884Z"
   },
-  "fetchedAt": "2026-12-17T05:56:27.148Z"
+  "fetchedAt": "2026-12-17T13:11:22.493Z"
 }
