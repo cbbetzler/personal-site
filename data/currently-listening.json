@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Geek Stink Breath",
-    "show": "Green Day",
-    "url": "https://open.spotify.com/track/1Dwxsxt3kpT3dZuzNrbLjS",
-    "image": "https://i.scdn.co/image/ab67616d0000b273f7bcced5cc8ee6e45f8f3330",
-    "playedAt": "2026-12-17T06:25:05.416Z"
+    "title": "doing my best",
+    "show": "Hazlett",
+    "url": "https://open.spotify.com/track/7t0ohvf7w4e8VacR124wbA",
+    "image": "https://i.scdn.co/image/ab67616d0000b273403906926a4bb7f3aec4748a",
+    "playedAt": "2026-12-17T16:50:13.797Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8ab39175dd0f1432e64027e114",
     "playedAt": "2026-12-16T17:59:00.884Z"
   },
-  "fetchedAt": "2026-12-17T13:11:22.493Z"
+  "fetchedAt": "2026-12-17T18:28:11.565Z"
 }
