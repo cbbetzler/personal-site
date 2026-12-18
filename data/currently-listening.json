@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "doing my best",
-    "show": "Hazlett",
-    "url": "https://open.spotify.com/track/7t0ohvf7w4e8VacR124wbA",
-    "image": "https://i.scdn.co/image/ab67616d0000b273403906926a4bb7f3aec4748a",
-    "playedAt": "2026-12-17T16:50:13.797Z"
+    "title": "Big Mountain",
+    "show": "Wormy",
+    "url": "https://open.spotify.com/track/3KIYTLhc8Xq6SwINYTckwo",
+    "image": "https://i.scdn.co/image/ab67616d0000b2734235a22368b8648b353a459c",
+    "playedAt": "2026-12-17T16:54:42.554Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8ab39175dd0f1432e64027e114",
     "playedAt": "2026-12-16T17:59:00.884Z"
   },
-  "fetchedAt": "2026-12-17T18:28:11.565Z"
+  "fetchedAt": "2026-12-18T02:22:36.325Z"
 }
