@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Big Mountain",
-    "show": "Wormy",
-    "url": "https://open.spotify.com/track/3KIYTLhc8Xq6SwINYTckwo",
-    "image": "https://i.scdn.co/image/ab67616d0000b2734235a22368b8648b353a459c",
-    "playedAt": "2026-12-17T16:54:42.554Z"
+    "title": "Mele Kalikimaka (Merry Christmas)",
+    "show": "Bing Crosby, The Andrews Sisters",
+    "url": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo",
+    "image": "https://i.scdn.co/image/ab67616d0000b2738004cd6b343732b0e1e666f5",
+    "playedAt": "2026-12-19T04:27:21.443Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8a65c1a83e85243b85ffb4a1f5",
     "playedAt": "2026-12-19T00:32:39.392Z"
   },
-  "fetchedAt": "2026-12-19T00:32:39.392Z"
+  "fetchedAt": "2026-12-19T06:15:59.308Z"
 }
