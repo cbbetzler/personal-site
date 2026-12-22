@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "Fairytale of New York (feat. Kirsty MacColl) - Edit",
-    "show": "The Pogues, Kirsty MacColl",
-    "url": "https://open.spotify.com/track/4soJpnUFA0SPs7XTi6QIVp",
-    "image": "https://i.scdn.co/image/ab67616d0000b273312c382a6889caa7ee8b3cc5",
-    "playedAt": "2026-12-19T04:31:28.578Z"
+    "title": "New York Heat",
+    "show": "Arts Fishing Club",
+    "url": "https://open.spotify.com/track/2kOon6aSImfSVFB3UzQVVv",
+    "image": "https://i.scdn.co/image/ab67616d0000b27373dc1743456d2371aa43d0c6",
+    "playedAt": "2026-12-22T16:50:59.422Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "The Web of Influence Revealed in the Epstein Files",
+    "title": "A Beloved College Is Closing. It Won’t Be the Last.",
     "show": "The Daily",
-    "url": "https://open.spotify.com/episode/50WYCaIhMmB6L1SjX7KxXX",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a669b7dc9ac9ad0abf8e4a33f",
-    "playedAt": "2026-12-21T19:01:50.025Z"
+    "url": "https://open.spotify.com/episode/1qdvrE1103EAtrTS6LbadK",
+    "image": "https://i.scdn.co/image/ab6765630000ba8a7ff3b76b763c90d2efa286f7",
+    "playedAt": "2026-12-22T16:50:59.422Z"
   },
-  "fetchedAt": "2026-12-21T19:01:50.025Z"
+  "fetchedAt": "2026-12-22T16:50:59.422Z"
 }
