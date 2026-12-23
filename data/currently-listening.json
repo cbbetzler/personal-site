@@ -1,19 +1,19 @@
 {
   "music": {
     "type": "track",
-    "title": "New York Heat",
-    "show": "Arts Fishing Club",
-    "url": "https://open.spotify.com/track/2kOon6aSImfSVFB3UzQVVv",
-    "image": "https://i.scdn.co/image/ab67616d0000b27373dc1743456d2371aa43d0c6",
-    "playedAt": "2026-12-22T16:52:47.186Z"
+    "title": "Turn the Car Over",
+    "show": "Brother Castor",
+    "url": "https://open.spotify.com/track/0UN8PoZL5pRSiEbBGMS0kB",
+    "image": "https://i.scdn.co/image/ab67616d0000b2736513b977bfa8ad76106ca2a7",
+    "playedAt": "2026-12-22T16:53:34.428Z"
   },
   "podcast": {
     "type": "episode",
-    "title": "A Beloved College Is Closing. It Won’t Be the Last.",
-    "show": "The Daily",
-    "url": "https://open.spotify.com/episode/1qdvrE1103EAtrTS6LbadK",
-    "image": "https://i.scdn.co/image/ab6765630000ba8a7ff3b76b763c90d2efa286f7",
-    "playedAt": "2026-12-22T16:50:59.422Z"
+    "title": "Our 2027 tech predictions + Santa Claude is Coming to Town",
+    "show": "Machine Gods",
+    "url": "https://open.spotify.com/episode/0hKTUrUpbmjzeXlE0JdbZr",
+    "image": "https://i.scdn.co/image/ab6765630000ba8aa0cb15822e6ee9fbb0b1b043",
+    "playedAt": "2026-12-23T17:22:25.563Z"
   },
-  "fetchedAt": "2026-12-22T22:00:22.313Z"
+  "fetchedAt": "2026-12-23T17:22:25.563Z"
 }
