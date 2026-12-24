@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Fairytale of New York (feat. Kirsty MacColl)",
-    "show": "The Pogues, Kirsty MacColl",
-    "url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
-    "image": "https://i.scdn.co/image/ab67616d0000b273d78a4f4946cd9081bd6b57b5",
-    "playedAt": "2026-12-24T04:01:46.984Z"
+    "title": "Snowbank Blues",
+    "show": "The Backseat Lovers",
+    "url": "https://open.spotify.com/track/3SsGrCb1eaSpGhRDqPaTln",
+    "image": "https://i.scdn.co/image/ab67616d0000b27371bdd42995c7b1ee2951ca5d",
+    "playedAt": "2026-12-24T23:22:07.798Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8aa0cb15822e6ee9fbb0b1b043",
     "playedAt": "2026-12-23T17:22:25.563Z"
   },
-  "fetchedAt": "2026-12-24T11:32:11.109Z"
+  "fetchedAt": "2026-12-24T23:28:54.979Z"
 }
