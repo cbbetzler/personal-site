@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Snowbank Blues",
-    "show": "The Backseat Lovers",
-    "url": "https://open.spotify.com/track/3SsGrCb1eaSpGhRDqPaTln",
-    "image": "https://i.scdn.co/image/ab67616d0000b27371bdd42995c7b1ee2951ca5d",
-    "playedAt": "2026-12-24T23:22:07.798Z"
+    "title": "Sleigh Ride",
+    "show": "The Ronettes",
+    "url": "https://open.spotify.com/track/5ASM6Qjiav2xPe7gRkQMsQ",
+    "image": "https://i.scdn.co/image/ab67616d0000b2730899a5627109fbfd913f1727",
+    "playedAt": "2026-12-25T17:55:28.849Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8aa0cb15822e6ee9fbb0b1b043",
     "playedAt": "2026-12-23T17:22:25.563Z"
   },
-  "fetchedAt": "2026-12-24T23:28:54.979Z"
+  "fetchedAt": "2026-12-25T19:52:17.858Z"
 }
