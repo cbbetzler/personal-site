@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Awake My Soul - Live",
-    "show": "Mumford & Sons",
-    "url": "https://open.spotify.com/track/2MFaNJqzg76YyaFm4anzKv",
-    "image": "https://i.scdn.co/image/ab67616d0000b2738a2edaae82a1b985e4fa4be4",
-    "playedAt": "2026-12-26T16:21:37.901Z"
+    "title": "Going Back to Georgia",
+    "show": "Nanci Griffith",
+    "url": "https://open.spotify.com/track/3aDb1D6h3BU7gJIMohLh7q",
+    "image": "https://i.scdn.co/image/ab67616d0000b27307b01b63b782620aabd14f76",
+    "playedAt": "2026-12-27T04:09:59.470Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8aa0cb15822e6ee9fbb0b1b043",
     "playedAt": "2026-12-23T17:22:25.563Z"
   },
-  "fetchedAt": "2026-12-26T18:07:52.579Z"
+  "fetchedAt": "2026-12-27T08:53:04.629Z"
 }
