@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Lost Coast",
+    "title": "Before We Lose Our Mind",
     "show": "The Hip Abduction",
-    "url": "https://open.spotify.com/track/5bodn3LQr5DCefgXP6eC7l",
-    "image": "https://i.scdn.co/image/ab67616d0000b273dce413e9c04dfb5d7968ed54",
-    "playedAt": "2026-12-29T02:27:31.277Z"
+    "url": "https://open.spotify.com/track/5H3VbmuSclQSc36L49Vnlb",
+    "image": "https://i.scdn.co/image/ab67616d0000b273c789ccec2d9c5402eaa8530f",
+    "playedAt": "2026-12-29T04:46:18.371Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8aa0cb15822e6ee9fbb0b1b043",
     "playedAt": "2026-12-23T17:22:25.563Z"
   },
-  "fetchedAt": "2026-12-29T02:27:31.277Z"
+  "fetchedAt": "2026-12-29T11:04:42.845Z"
 }
