@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Before We Lose Our Mind",
-    "show": "The Hip Abduction",
-    "url": "https://open.spotify.com/track/5H3VbmuSclQSc36L49Vnlb",
-    "image": "https://i.scdn.co/image/ab67616d0000b273c789ccec2d9c5402eaa8530f",
-    "playedAt": "2026-12-29T04:46:18.371Z"
+    "title": "The Banjo Song",
+    "show": "Mumford & Sons",
+    "url": "https://open.spotify.com/track/5PaMVKwU9grvLwb6oORlnm",
+    "image": "https://i.scdn.co/image/ab67616d0000b273192f60a400ee278d0fa10d8d",
+    "playedAt": "2026-12-30T22:08:59.101Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8a92b317f917f945f10117aef7",
     "playedAt": "2026-12-29T18:52:40.958Z"
   },
-  "fetchedAt": "2026-12-29T18:52:40.958Z"
+  "fetchedAt": "2026-12-30T22:08:59.101Z"
 }
