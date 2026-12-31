@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "The Banjo Song",
-    "show": "Mumford & Sons",
-    "url": "https://open.spotify.com/track/5PaMVKwU9grvLwb6oORlnm",
-    "image": "https://i.scdn.co/image/ab67616d0000b273192f60a400ee278d0fa10d8d",
-    "playedAt": "2026-12-30T22:08:59.101Z"
+    "title": "Going to California",
+    "show": "Pressing Strings",
+    "url": "https://open.spotify.com/track/4mZyVmS6EPzf7CPlhnYltm",
+    "image": "https://i.scdn.co/image/ab67616d0000b27364bc0c7811314410b039b596",
+    "playedAt": "2026-12-31T01:30:39.560Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8a92b317f917f945f10117aef7",
     "playedAt": "2026-12-29T18:52:40.958Z"
   },
-  "fetchedAt": "2026-12-30T22:08:59.101Z"
+  "fetchedAt": "2026-12-31T02:46:17.786Z"
 }
