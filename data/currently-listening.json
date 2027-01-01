@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Elephant",
-    "show": "Tame Impala",
-    "url": "https://open.spotify.com/track/6qZjm61s6u8Ead9sWxCDro",
-    "image": "https://i.scdn.co/image/ab67616d0000b273370c12f82872c9cfaee80193",
-    "playedAt": "2026-12-31T17:19:42.725Z"
+    "title": "Sinner",
+    "show": "The Last Dinner Party",
+    "url": "https://open.spotify.com/track/4fBEzQfcHgiSQFOF6gXasu",
+    "image": "https://i.scdn.co/image/ab67616d0000b273d5e307723ba7d2ae1c3a87a8",
+    "playedAt": "2026-12-31T22:53:00.177Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8a92b317f917f945f10117aef7",
     "playedAt": "2026-12-29T18:52:40.958Z"
   },
-  "fetchedAt": "2026-12-31T18:49:00.334Z"
+  "fetchedAt": "2027-01-01T00:42:01.910Z"
 }
