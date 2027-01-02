@@ -1,11 +1,11 @@
 {
   "music": {
     "type": "track",
-    "title": "Breezeblocks",
-    "show": "alt-J",
-    "url": "https://open.spotify.com/track/3n69hLUdIsSa1WlRmjMZlW",
-    "image": "https://i.scdn.co/image/ab67616d0000b273609c89ad17eb28c2013c56c6",
-    "playedAt": "2026-12-31T22:55:01.543Z"
+    "title": "Light On",
+    "show": "Maggie Rogers",
+    "url": "https://open.spotify.com/track/6UnCGAEmrbGIOSmGRZQ1M2",
+    "image": "https://i.scdn.co/image/ab67616d0000b273d658a02ba8931985bdc4e0da",
+    "playedAt": "2027-01-02T02:08:32.461Z"
   },
   "podcast": {
     "type": "episode",
@@ -15,5 +15,5 @@
     "image": "https://i.scdn.co/image/ab6765630000ba8a92b317f917f945f10117aef7",
     "playedAt": "2026-12-29T18:52:40.958Z"
   },
-  "fetchedAt": "2027-01-01T08:25:42.095Z"
+  "fetchedAt": "2027-01-02T06:27:27.840Z"
 }
